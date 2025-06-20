@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskManager</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<div class="container">
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="logo">Task Manager</div>
+        <div class="nav-links">
+            <a href="#" class="active" data-page="tasks">Tasks</a>
+            <a href="#" data-page="calendar">Calendar</a>
+            <a href="#" data-page="stats">Statistics</a>
+            <button id="theme-toggle" class="btn-theme">
+                <span class="light-icon">☀️</span>
+                <span class="dark-icon">🌙</span>
+            </button>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Tasks Section -->
+        <section id="tasks-section" class="page active-page">
+            <div class="task-header">
+                <h2>My Tasks</h2>
+                <button id="add-task-btn" class="btn-add">+ Add Task</button>
+            </div>
+
+            <div class="task-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+            </div>
+
+            <div class="task-list">
+                <!-- Tasks will be added here dynamically -->
+            </div>
+        </section>
+
+        <!-- Calendar Section -->
+        <section id="calendar-section" class="page">
+            <div class="calendar-header">
+                <h2>Calendar View</h2>
+                <div class="calendar-controls">
+                    <button id="prev-month" class="btn-calendar">&lt;</button>
+                    <h3 id="current-month">June 2023</h3>
+                    <button id="next-month" class="btn-calendar">&gt;</button>
+                </div>
+            </div>
+            <div class="calendar-container">
+                <div class="calendar-weekdays">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+                <div class="calendar-days" id="calendar-days">
+                    <!-- Days will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section id="stats-section" class="page">
+            <h2>Task Statistics</h2>
+            <div class="stats-container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Task Summary</h3>
+                        <div class="stat-summary">
+                            <div class="stat-item">
+                                <span class="stat-value" id="total-tasks">0</span>
+                                <span class="stat-label">Total Tasks</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="completed-tasks">0</span>
+                                <span class="stat-label">Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="pending-tasks">0</span>
+                                <span class="stat-label">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Tasks by Priority</h3>
+                        <canvas id="priority-chart"></canvas>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Tasks by Category</h3>
+                        <canvas id="category-chart"></canvas>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Completion Rate</h3>
+                        <canvas id="completion-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Add Task Modal -->
+<div id="task-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Add New Task</h3>
+        <form id="task-form">
+            <div class="form-group">
+                <label for="task-title">Task Title</label>
+                <input type="text" id="task-title" required>
+            </div>
+            <div class="form-group">
+                <label for="task-description">Description</label>
+                <textarea id="task-description" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="task-due">Due Date</label>
+                <input type="date" id="task-due">
+            </div>
+            <div class="form-group">
+                <label for="task-priority">Priority</label>
+                <select id="task-priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="task-category">Category</label>
+                <input type="text" id="task-category" placeholder="Work, Personal, etc.">
+            </div>
+            <button type="submit" class="btn-add">Save Task</button>
+        </form>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/tasks.js"></script>
+</body>
+</html>
