@@ -548,25 +548,24 @@ document.addEventListener('DOMContentLoaded', init);
          localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
      });
  }
-// Setup event listeners
-function setupEventListeners() {
-    // Add task button
+
+function setupEventListeners(){
     addTaskBtn.addEventListener('click', () => {
         taskModal.style.display = 'flex';
     });
 
-    // Close modal
+
     closeModal.addEventListener('click', () => {
         taskModal.style.display = 'none';
     });
 
-    // Form submission
+
     taskForm.addEventListener('submit', (e) => {
         e.preventDefault();
         addNewTask();
     });
 
-    // Filter buttons
+
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             filterBtns.forEach(b => b.classList.remove('active'));
@@ -575,7 +574,6 @@ function setupEventListeners() {
         });
     });
 
-    // Task actions (complete/delete)
     taskList.addEventListener('click', (e) => {
         if (e.target.classList.contains('btn-complete')) {
             const taskId = parseInt(e.target.dataset.id);
@@ -588,21 +586,21 @@ function setupEventListeners() {
         }
     });
 
-    // Page navigation
+
     pageLinks.forEach(link => {
         link.addEventListener('click', (e) => {
             e.preventDefault();
             const pageId = link.dataset.page;
             showPage(pageId);
 
-            // Update active link
+            
             pageLinks.forEach(l => l.classList.remove('active'));
             link.classList.add('active');
         });
     });
 }
 
-// Add new task
+
 function addNewTask() {
     const title = document.getElementById('task-title').value;
     const description = document.getElementById('task-description').value;
@@ -626,7 +624,7 @@ function addNewTask() {
     taskForm.reset();
 }
 
-// Toggle task completion status
+
 function toggleTaskComplete(taskId) {
     tasks = tasks.map(task => {
         if (task.id === taskId) {
@@ -637,13 +635,13 @@ function toggleTaskComplete(taskId) {
     renderTasks();
 }
 
-// Delete task
+
 function deleteTask(taskId) {
     tasks = tasks.filter(task => task.id !== taskId);
     renderTasks();
 }
 
-// Show specific page
+
 function showPage(pageId) {
     pages.forEach(page => {
         page.classList.remove('active-page');
@@ -653,5 +651,4 @@ function showPage(pageId) {
     });
 }
 
-// Initialize the app when DOM is loaded
 document.addEventListener('DOMContentLoaded', init);

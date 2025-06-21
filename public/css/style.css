@@ -1,4 +1,4 @@
-/* Base Styles */
+
 :root {
     --primary: #3B82F6;
     --primary-light: #93C5FD;
@@ -28,14 +28,14 @@ body {
     color: var(--text-dark);
 }
 
-/* Container */
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
-/* Top Navigation */
+
 .top-nav {
     display: flex;
     justify-content: space-between;
@@ -73,7 +73,7 @@ body {
     font-weight: 600;
 }
 
-/* Buttons */
+
 .btn {
     padding: 8px 16px;
     border-radius: 6px;
@@ -131,7 +131,7 @@ body {
     background-color: #2563EB;
 }
 
-/* Task Section */
+
 .task-header {
     display: flex;
     justify-content: space-between;
@@ -164,7 +164,7 @@ body {
     border-color: var(--primary);
 }
 
-/* Task List */
+
 .task-list {
     display: flex;
     flex-direction: column;
@@ -240,7 +240,7 @@ body {
     gap: 8px;
 }
 
-/* Modal */
+
 .modal {
     display: none;
     position: fixed;
@@ -276,7 +276,7 @@ body {
     color: var(--text-dark);
 }
 
-/* Form Styles */
+
 .form-group {
     margin-bottom: 16px;
 }
@@ -302,7 +302,7 @@ body {
     min-height: 60px;
 }
 
-/* Auth Pages */
+
 .auth-container {
     display: flex;
     justify-content: center;
@@ -340,7 +340,7 @@ body {
     text-decoration: underline;
 }
 
-/* Pages */
+
 .page {
     display: none;
 }
@@ -348,7 +348,7 @@ body {
 .page.active-page {
     display: block;
 }
-/* Statistics Page */
+
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -392,7 +392,7 @@ canvas {
     max-height: 250px;
     margin-top: 15px;
 }
-/* Calendar Page */
+
 .calendar-header {
     display: flex;
     justify-content: space-between;
@@ -499,7 +499,7 @@ canvas {
     background-color: var(--primary-light);
     border-left: 2px solid var(--primary);
 }
-/* Dark Mode */
+
 body.dark-mode {
     --primary: #60A5FA;
     --primary-light: #1E40AF;
@@ -543,8 +543,8 @@ body.dark-mode .light-icon {
     display: none;
 }
 
-/* Add to existing modal style */
+
 .modal-content {
     background-color: var(--bg-white);
-    /* ... existing styles ... */
+  
 }

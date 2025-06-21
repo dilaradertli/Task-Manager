@@ -1,4 +1,4 @@
-// DOM Elements
+
 const loginForm = document.getElementById('login-form');
 const registerForm = document.getElementById('register-form');
 const logoutBtn = document.getElementById('logout-btn');
@@ -10,7 +10,7 @@ const PASSWORD_REQUIREMENTS = {
     requireSpecialChar: true
 };
 
-// Sample user data (in a real app, this would be in a database)
+
 const users = [
     {
         id: 1,
@@ -20,7 +20,6 @@ const users = [
     }
 ];
 
-// Check if user is logged in
 function checkAuth() {
     const token = localStorage.getItem('authToken');
     if (token && window.location.pathname.includes('login.html')) {
@@ -30,7 +29,7 @@ function checkAuth() {
     }
 }
 
-// Login function
+
 function login(email, password) {
     const user = users.find(u => u.email === email && u.password === password);
     if (user) {
@@ -42,7 +41,7 @@ function login(email, password) {
     }
 }
 
-// Register function
+
 function register(name, email, password) {
     const userExists = users.some(u => u.email === email);
     if (userExists) {
@@ -61,7 +60,7 @@ function register(name, email, password) {
     alert('Registration successful! Please login.');
     window.location.href = 'login.html';
 }
-// Logout function
+
 function logout() {
     localStorage.removeItem('authToken');
     localStorage.removeItem('currentUser');
@@ -105,7 +104,7 @@ function getPasswordFeedback(password) {
     };
 }
 
-// Event Listeners
+
 if (loginForm) {
     loginForm.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -169,5 +168,5 @@ if (logoutBtn) {
     logoutBtn.addEventListener('click', logout);
 }
 
-// Check authentication on page load
+
 checkAuth();
