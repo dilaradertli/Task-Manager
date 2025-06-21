@@ -50,6 +50,29 @@ Task Manager, kullanıcıların günlük görevlerini yönetmelerine yardımcı 
 - Tek Sayfa Uygulama (SPA) benzeri gezinme
 - Responsive tasarım
 
+## Proje ait resimler
+![Image](https://github.com/user-attachments/assets/8ee80733-6b6c-43ca-b425-de6c8238904e)
+
+![Image](https://github.com/user-attachments/assets/23f4f471-9211-4a33-afe6-5220f7f849cd)
+
+![Image](https://github.com/user-attachments/assets/16cf9f09-28b1-4473-aae0-b8fd2a6df9e9)
+
+![Image](https://github.com/user-attachments/assets/f4fafbb1-b32d-49d9-9acc-b40a8e0abcea)
+
+![Image](https://github.com/user-attachments/assets/19ca7393-af29-4039-98cd-fb92448e3119)
+
+![Image](https://github.com/user-attachments/assets/35b6224c-be14-49c5-82e0-3c51b9aa90ad)
+
+![Image](https://github.com/user-attachments/assets/3e052c15-d527-415f-bf3d-cdeb86c17409)
+
+![Image](https://github.com/user-attachments/assets/f39a00bd-79d6-4b06-ae19-6b8aba3cb8d4)
+
+![Image](https://github.com/user-attachments/assets/81dcb449-9213-4b9c-9954-0f0226b5bbe3)
+
+![Image](https://github.com/user-attachments/assets/654f154d-ddcf-4029-ad0e-31f378ec5f6d)
+
+![Image](https://github.com/user-attachments/assets/69d6e896-51c6-4029-b017-3bd73e31b0fc)
+
 ## 🚀 Kurulum Rehberi
 
 1. **Gereksinimler**:
